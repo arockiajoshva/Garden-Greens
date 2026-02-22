@@ -123,6 +123,9 @@ $data = mysqli_query($conn,"SELECT * FROM new_arrivals ORDER BY id DESC");
                     <td><?php echo $p['name']; ?></td>
                     <td>₹<?php echo $p['price']; ?></td>
                     <td>
+                        <a href="edit-new-arrival.php?id=<?php echo $p['id']; ?>" class="btn btn-sm" style="padding: 6px 12px; font-size: 12px; background-color: #f39c12; color: white;">
+                            <i class="fas fa-edit"></i> Edit
+                        </a>
                         <a href="?del=<?php echo $p['id']; ?>" class="btn btn-danger" style="padding: 6px 12px; font-size: 12px;" onclick="return confirm('Delete?')">
                             <i class="fas fa-trash"></i> Delete
                         </a>

@@ -290,7 +290,7 @@
     <!-- FAQ Section -->
     <section class="faq-section fade-up">
         <div class="container">
-            <h2 class="section-title">Frequently Asked Questions</h2>
+            <h2 id="section-tittle">Frequently Asked Questions</h2>
             <div class="faq-container">
                 <div class="faq-item">
                     <div class="faq-question">
